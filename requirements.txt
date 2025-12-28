@@ -1,0 +1,31 @@
+# EyeOnRoad-SafeDriving - requirements.txt
+# Target OS: Windows
+# Recommended Python: 3.10.x (you said you have 3.10.9 venv)
+
+# --- CUDA / PyTorch (for NVIDIA GTX 1660 Ti) ---
+# This lets pip find CUDA 11.8 wheels for torch while still installing other packages from PyPI.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch
+torchvision
+torchaudio
+
+# --- Core scientific stack ---
+numpy>=1.23
+scipy>=1.9
+
+# --- Computer vision / webcam ---
+opencv-contrib-python>=4.8
+mediapipe>=0.10
+
+# --- Object detection (YOLOv8) ---
+ultralytics>=8.0
+
+# --- Notebook runtime (VS Code / Jupyter) ---
+notebook>=7.0
+ipykernel>=6.29
+
+# --- Common utilities used in the notebook ---
+matplotlib>=3.7
+pillow>=9.5
+pyyaml>=6.0
+tqdm>=4.66
